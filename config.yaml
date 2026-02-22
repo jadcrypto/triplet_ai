@@ -1,0 +1,283 @@
+model_list:
+  # === PRIMARY: OpenRouter - Meta Llama 3.3 70B (free) ===
+  - model_name: oracle-model
+    litellm_params:
+      model: openrouter/meta-llama/llama-3.3-70b-instruct:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  - model_name: strategist-model
+    litellm_params:
+      model: openrouter/meta-llama/llama-3.3-70b-instruct:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # === EXECUTIONER (Adnan) ===
+  - model_name: executioner-model
+    litellm_params:
+      model: openrouter/meta-llama/llama-3.3-70b-instruct:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # === FREE TIER - OpenRouter (Sorted by Weekly Tokens Desc) ===
+
+  # Z.ai GLM 4.5 Air - 61.1B tokens/week, 131k ctx
+  - model_name: free-glm4air
+    litellm_params:
+      model: openrouter/z-ai/glm-4.5-air:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # DeepSeek R1 0528 - 29.9B tokens/week, 163k ctx
+  - model_name: free-deepseek-r1
+    litellm_params:
+      model: openrouter/deepseek/deepseek-r1-0528:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Qwen3 235B A22B Thinking 2507 - 16.7B tokens/week, 131k ctx
+  - model_name: free-qwen3-235b-thinking
+    litellm_params:
+      model: openrouter/qwen/qwen3-235b-a22b-thinking-2507:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Arcee AI Trinity Mini - 4.12B tokens/week, 131k ctx
+  - model_name: free-arcee-trinity
+    litellm_params:
+      model: openrouter/arcee-ai/arcee-trinity-mini:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # OpenAI gpt-oss-120b - 5.51B tokens/week, 131k ctx
+  - model_name: free-gpt-oss-120b
+    litellm_params:
+      model: openrouter/openai/gpt-oss-120b:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # NVIDIA Nemotron Nano 12B 2 VL - 3.71B tokens/week, 128k ctx
+  - model_name: free-nemotron-12b
+    litellm_params:
+      model: openrouter/nvidia/nemotron-nano-12b-v2-vl:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # NVIDIA Nemotron Nano 9B V2 - 3.28B tokens/week, 128k ctx
+  - model_name: free-nemotron-9b
+    litellm_params:
+      model: openrouter/nvidia/nemotron-nano-9b-v2:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Qwen3 VL 235B A22B Thinking - 3.27B tokens/week, 131k ctx
+  - model_name: free-qwen3-vl-235b
+    litellm_params:
+      model: openrouter/qwen/qwen3-vl-235b-a22b-thinking:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Qwen3 VL 30B A3B Thinking - 2.72B tokens/week, 131k ctx
+  - model_name: free-qwen3-vl-30b
+    litellm_params:
+      model: openrouter/qwen/qwen3-vl-30b-a3b-thinking:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Meta Llama 3.3 70B - 2.26B tokens/week, 128k ctx
+  - model_name: free-llama3-70b
+    litellm_params:
+      model: openrouter/meta-llama/llama-3.3-70b-instruct:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Google Gemma 3 27B - 610M tokens/week, 131k ctx
+  - model_name: free-gemma3-27b
+    litellm_params:
+      model: openrouter/google/gemma-3-27b-it:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Qwen3 Coder 480B A35B - 660M tokens/week, 262k ctx
+  - model_name: free-qwen3-coder-480b
+    litellm_params:
+      model: openrouter/qwen/qwen3-coder-480b-a35b:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Qwen3 Next 80B A3B - 529M tokens/week, 262k ctx
+  - model_name: free-qwen3-80b
+    litellm_params:
+      model: openrouter/qwen/qwen3-next-80b-a3b-instruct:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # OpenAI gpt-oss-20b - 950M tokens/week, 131k ctx
+  - model_name: free-gpt-oss-20b
+    litellm_params:
+      model: openrouter/openai/gpt-oss-20b:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Mistral Small 3.1 24B - 178M tokens/week, 128k ctx
+  - model_name: free-mistral-small
+    litellm_params:
+      model: openrouter/mistralai/mistral-small-3.1-24b-instruct:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Nous Hermes 3 405B - 105M tokens/week, 131k ctx
+  - model_name: free-hermes-405b
+    litellm_params:
+      model: openrouter/nousresearch/hermes-3-llama-3.1-405b:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Google Gemma 3 12B - 59.2M tokens/week, 32k ctx
+  - model_name: free-gemma3-12b
+    litellm_params:
+      model: openrouter/google/gemma-3-12b-it:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Meta Llama 3.2 3B - 65.7M tokens/week, 131k ctx
+  - model_name: free-llama3-3b
+    litellm_params:
+      model: openrouter/meta-llama/llama-3.2-3b-instruct:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Qwen3 4B - 73.8M tokens/week, 40k ctx
+  - model_name: free-qwen3-4b
+    litellm_params:
+      model: openrouter/qwen/qwen3-4b:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Google Gemma 3 4B - 70.3M tokens/week, 32k ctx
+  - model_name: free-gemma3-4b
+    litellm_params:
+      model: openrouter/google/gemma-3-4b-it:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Google Gemma 3n 4B - 116M tokens/week, 8k ctx
+  - model_name: free-gemma3n-4b
+    litellm_params:
+      model: openrouter/google/gemma-3n-e4b-it:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Google Gemma 3n 2B - 68.2M tokens/week, 8k ctx
+  - model_name: free-gemma3n-2b
+    litellm_params:
+      model: openrouter/google/gemma-3n-e2b-it:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Venice Uncensored - 262M tokens/week, 32k ctx
+  - model_name: free-venice
+    litellm_params:
+      model: openrouter/venice/uncensored:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Sourceful Riverflow V2 Standard Preview - 17.2M tokens/week, 8k ctx
+  - model_name: free-riverflow-standard
+    litellm_params:
+      model: openrouter/sourceful/riverflow-v2-standard-preview:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # Sourceful Riverflow V2 Fast Preview - 14.3M tokens/week, 8k ctx
+  - model_name: free-riverflow-fast
+    litellm_params:
+      model: openrouter/sourceful/riverflow-v2-fast-preview:free
+      api_key: os.environ/OPENROUTER_API_KEY
+
+  # === PAID BACKUP 1: Gemini ===
+  - model_name: oracle-gemini
+    litellm_params:
+      model: gemini/gemini-2.0-flash
+      api_key: os.environ/GEMINI_API_KEY
+
+  - model_name: strategist-gemini
+    litellm_params:
+      model: gemini/gemini-2.0-flash
+      api_key: os.environ/GEMINI_API_KEY
+
+  # === PAID BACKUP 2: Groq ===
+  - model_name: oracle-groq
+    litellm_params:
+      model: groq/llama-3.3-70b-versatile
+      api_key: os.environ/GROQ_API_KEY
+
+  - model_name: strategist-groq
+    litellm_params:
+      model: groq/llama-3.3-70b-versatile
+      api_key: os.environ/GROQ_API_KEY
+
+  # === PAID BACKUP 3: SiliconFlow ===
+  - model_name: oracle-silicon
+    litellm_params:
+      model: openai/Qwen/Qwen2.5-7B-Instruct
+      api_base: https://api.siliconflow.cn/v1
+      api_key: os.environ/SILICONFLOW_API_KEY
+
+  - model_name: strategist-silicon
+    litellm_params:
+      model: openai/Qwen/Qwen2.5-7B-Instruct
+      api_base: https://api.siliconflow.cn/v1
+      api_key: os.environ/SILICONFLOW_API_KEY
+
+  # === LAST RESORT: Ollama Local ===
+  - model_name: fallback-local
+    litellm_params:
+      model: ollama/llama3.2:3b
+      api_base: http://localhost:11434
+
+router_settings:
+  routing_strategy: simple-shuffle
+  num_retries: 0
+  timeout: 45
+  set_verbose: false
+
+fallbacks:
+  # ─── Oracle (Tamim / analysis agent) ───────────────────────────────────────
+  # Order: proven-working first → rate-limited (retry-able) → NotFound last
+  # Proven working in live log: free-glm4air, free-deepseek-r1, free-nemotron-12b
+  - oracle-model:
+    - free-glm4air            # 61.1B tok/wk  ✓ worked in log
+    - free-deepseek-r1        # 29.9B tok/wk  ✓ worked in log
+    - free-nemotron-12b       # 3.71B tok/wk  ✓ worked in log
+    - free-nemotron-9b        # 3.28B tok/wk  likely OK
+    - free-llama3-70b         # 2.26B tok/wk  rate-limited but retriable
+    - free-gpt-oss-20b        # 950M tok/wk   likely OK
+    - free-qwen3-80b          # 529M tok/wk   likely OK
+    - free-gemma3-27b         # 610M tok/wk   rate-limited but retriable
+    - free-mistral-small      # 178M tok/wk   rate-limited but retriable
+    - free-venice             # 262M tok/wk   backup
+    - free-gemma3-12b         # 59.2M tok/wk  backup
+    - free-qwen3-4b           # 73.8M tok/wk  backup
+    - free-gemma3-4b          # 70.3M tok/wk  backup
+    - free-llama3-3b          # 65.7M tok/wk  backup
+    - oracle-gemini           # paid backup
+    - oracle-groq             # paid backup  ✓ worked in log (last resort)
+    - oracle-silicon          # paid backup
+    # ↓ Known broken (NotFoundError/BadRequest) - kept at tail as last resort
+    - free-gpt-oss-120b       # 5.51B tok/wk  ✗ NotFoundError
+    - free-qwen3-235b-thinking # 16.7B tok/wk ✗ NotFoundError
+    - free-arcee-trinity      # 4.12B tok/wk  ✗ BadRequest
+    - free-hermes-405b        # 105M tok/wk   ✗ RateLimit (persistent)
+    - fallback-local
+
+  # ─── Strategist (Eyad / Adnan agents) ──────────────────────────────────────
+  - strategist-model:
+    - free-glm4air
+    - free-deepseek-r1
+    - free-nemotron-12b
+    - free-nemotron-9b
+    - free-llama3-70b
+    - free-gpt-oss-20b
+    - free-qwen3-80b
+    - free-gemma3-27b
+    - free-mistral-small
+    - free-venice
+    - free-gemma3-12b
+    - free-qwen3-4b
+    - free-gemma3-4b
+    - free-llama3-3b
+    - strategist-gemini
+    - strategist-groq
+    - strategist-silicon
+    - free-gpt-oss-120b
+    - free-qwen3-235b-thinking
+    - free-arcee-trinity
+    - free-hermes-405b
+    - fallback-local
+
+  # ─── Executioner (Adnan / safety auditor) ─────────────────────────────────
+  - executioner-model:
+    - free-glm4air
+    - free-deepseek-r1
+    - free-nemotron-12b
+    - free-llama3-70b
+    - free-gpt-oss-20b
+    - strategist-gemini
+    - strategist-groq
+    - strategist-silicon
+    - fallback-local
+

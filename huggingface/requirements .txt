@@ -1,0 +1,7 @@
+huggingface_hub
+gradio
+fastapi
+uvicorn
+pandas
+ccxt
+python-dotenv

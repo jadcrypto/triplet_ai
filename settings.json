@@ -1,0 +1,57 @@
+{
+    "global": {
+        "daily_target_pct": 20.0,
+        "max_dd_pct": 8.0,
+        "is_running": true,
+        "magic_number": 777888,
+        "trailing_activation_usd": 15.0,
+        "trailing_retracement_pct": 30.0,
+        "emergency_kill_switch": false,
+        "hedge_mode": true,
+        "initial_entry_enabled": true,
+        "min_initial_confidence": 0.55,
+        "profit_target_pct": 0.1,
+        "trailing_stop_activation_pct": 0.05
+    },
+    "mt5": {
+        "login": 11820189,
+        "password": "8tEhQN0*",
+        "server": "VantageInternational-Demo"
+    },
+    "eyad": {
+        "model": "oracle-model",
+        "macd_fast": 12,
+        "macd_slow": 26,
+        "macd_signal": 9,
+        "timeframe": "M5",
+        "rsi_period": 14,
+        "atr_period": 14,
+        "bb_std_dev": 2.0,
+        "use_divergence": true,
+        "min_confidence": 0.55
+    },
+    "tamim": {
+        "model": "strategist-model",
+        "risk_per_trade_pct": 1.0,
+        "martingale_multiplier": 1.2,
+        "hedge_threshold_pct": 2.0,
+        "max_concurrent_chains": 4,
+        "aggression_level": "NEUTRAL",
+        "min_tf_alignment": "M15",
+        "max_lot_size": 0.15,
+        "max_net_lots": 0.5,
+        "max_total_positions": 8,
+        "profit_target": 30.0,
+        "min_confidence_for_action": 0.55,
+        "allow_initial_entry": true,
+        "active_timeframe": "M5"
+    },
+    "adnan": {
+        "model": "executioner-model",
+        "margin_threshold": 200,
+        "max_slippage": 500,
+        "max_spread": 5000,
+        "tp_buffer_points": 50,
+        "use_trailing_stop": true
+    }
+}
